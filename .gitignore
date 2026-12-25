@@ -1,0 +1,13 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.LIB
+*.lib
+*.a
+*.out
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.code-workspace
