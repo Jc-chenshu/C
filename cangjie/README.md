@@ -2,6 +2,8 @@
 
 华为仓颉语言的学习练习，以及与 C 语言的同题对比。
 
+> 详细笔记见 [`cangjie-to-c-common-ground.md`](cangjie-to-c-common-ground.md)：从幻方的 Siamese 构造法讲起，对比 C 与仓颉的实现差异。
+
 ## `cangjie-vs-c/` —— 同一道题用 C 和仓颉各写一遍
 
 | 题目 | C 版本 | 仓颉版本 |
